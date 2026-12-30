@@ -23,6 +23,7 @@ I am open to entry-level Python Developer, Backend Developer, Full Stack Develop
 | Project | What it demonstrates |
 | --- | --- |
 | [Eduverse AI](https://github.com/sachinjangili/Eduverse-AI) | Personal full-stack learning platform using FastAPI, React, document processing, cited answers and adaptive learning. [Verified demo & evaluation](https://github.com/sachinjangili/Eduverse-AI/blob/main/docs/DEMO.md). |
+| [Churn Insights](https://github.com/sachinjangili/churn-insights) | AI-assisted, end-to-end telecom churn prediction lab: 3,150 real UCI records, grouped holdout, FastAPI, Docker and a dashboard. [Measured results](https://github.com/sachinjangili/churn-insights/blob/main/reports/MODEL_CARD.md). |
 | [Python Coding Exercises](https://github.com/sachinjangili/Python_AIML_INTERN) | Reusable Python functions for sliding windows, hashing and interval merging, with automated tests and GitHub Actions. |
 | [Quiz App](https://github.com/sachinjangili/QuizApp) | Browser-based quiz with JavaScript state and score tracking. |
 | [Tic-Tac-Toe](https://github.com/sachinjangili/TicTacToe) | JavaScript game logic, DOM interaction and state handling. |
@@ -31,12 +32,12 @@ I am open to entry-level Python Developer, Backend Developer, Full Stack Develop
 
 [View my GitHub activity](https://github.com/sachinjangili#year-link-2026) · [Browse all repositories](https://github.com/sachinjangili?tab=repositories)
 
-Public project repository snapshot, 30 December 2026 (excluding this profile README repository): 10 repositories, of which 9 have a primary language recorded by GitHub.
+Public project repository snapshot, 30 December 2026 (excluding this profile README repository): 11 repositories, of which 10 have a primary language recorded by GitHub.
 
 | Primary language | Repositories |
 | --- | ---: |
 | HTML | 3 |
-| Python | 3 |
+| Python | 4 |
 | JavaScript | 2 |
 | Java | 1 |
 
