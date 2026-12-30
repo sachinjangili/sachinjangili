@@ -22,7 +22,7 @@ I am open to entry-level Python Developer, Backend Developer, Full Stack Develop
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Eduverse AI](https://github.com/sachinjangili/Eduverse-AI) | Personal full-stack learning platform using FastAPI, React, document processing, cited answers, adaptive quizzes, mastery tracking and a reproducible tutor quality scorecard. |
+| [Eduverse AI](https://github.com/sachinjangili/Eduverse-AI) | Personal full-stack learning platform using FastAPI, React, document processing, cited answers and adaptive learning. [Verified demo & evaluation](https://github.com/sachinjangili/Eduverse-AI/blob/main/docs/DEMO.md). |
 | [Python Coding Exercises](https://github.com/sachinjangili/Python_AIML_INTERN) | Reusable Python functions for sliding windows, hashing and interval merging, with automated tests and GitHub Actions. |
 | [Quiz App](https://github.com/sachinjangili/QuizApp) | Browser-based quiz with JavaScript state and score tracking. |
 | [Tic-Tac-Toe](https://github.com/sachinjangili/TicTacToe) | JavaScript game logic, DOM interaction and state handling. |
